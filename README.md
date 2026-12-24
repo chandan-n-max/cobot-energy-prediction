@@ -1,5 +1,7 @@
 # Cobot energy prediction
 
+Live demo: https://cobot-energy-prediction.streamlit.app
+
 Can a simple formula predict how much electrical energy a collaborative robot uses for one movement, including movements it has never seen? And does a neural network do better?
 
 I tested this on two Universal Robots arms: the UR10 (phase 1) and the UR3 (phase 2). The short answer: a simple formula works well inside one arm, and it does not carry over to the other arm without a large error.
