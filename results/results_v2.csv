@@ -1,0 +1,28 @@
+test,method,MAE_J,MAE_95CI,MAPE_pct,MAPE_95CI
+1. UR10 ID-based: unseen motion type (9 rounds),Formula,210.6,188.3 to 234.0,75.3,66.8 to 84.3
+1. UR10 ID-based: unseen motion type (9 rounds),Physics baseline,82.4,71.1 to 96.1,24.6,22.4 to 27.0
+1. UR10 ID-based: unseen motion type (9 rounds),Neural network (20 seeds),79.2,seeds 40.5 to 123.2,27.7,seeds 13.6 to 45.1
+2. UR10 ID-based: unseen files (6 rounds),Formula,30.8,26.2 to 37.5,9.7,8.6 to 10.9
+2. UR10 ID-based: unseen files (6 rounds),Physics baseline,29.4,24.4 to 36.1,9.1,7.9 to 10.2
+2. UR10 ID-based: unseen files (6 rounds),Neural network (20 seeds),23.4,seeds 21.8 to 25.2,7.1,seeds 6.7 to 7.9
+3. UR10 extra 0.02 s movements (trained on all 162),Formula,234.2,175.1 to 277.2,41.2,31.6 to 48.3
+3. UR10 extra 0.02 s movements (trained on all 162),Physics baseline,154.8,112.3 to 191.1,27.2,21.3 to 32.0
+3. UR10 extra 0.02 s movements (trained on all 162),Neural network (20 seeds),245.7,seeds 5.7 to 572.5,42.8,seeds 1.3 to 99.3
+4. UR10 motion-based: unseen files (6 rounds),Formula,22.4,19.1 to 27.4,16.1,13.4 to 19.6
+4. UR10 motion-based: unseen files (6 rounds),Physics baseline,20.2,16.8 to 24.8,8.9,8.0 to 10.0
+4. UR10 motion-based: unseen files (6 rounds),Neural network (20 seeds),21.5,seeds 19.0 to 24.5,19.2,seeds 11.8 to 29.8
+5. UR3 exp3/4: unseen file (12 rounds),Formula,16.1,15.4 to 16.8,12.9,12.4 to 13.4
+5. UR3 exp3/4: unseen file (12 rounds),Physics baseline,16.2,15.5 to 17.0,12.6,12.1 to 13.1
+5. UR3 exp3/4: unseen file (12 rounds),Neural network (20 seeds),18.7,seeds 17.7 to 20.7,14.6,seeds 13.8 to 16.7
+6. Transfer: UR10 ID-based to UR3 exp3/4,Formula,647.4,629.8 to 665.8,617.7,598.8 to 635.6
+6. Transfer: UR10 ID-based to UR3 exp3/4,Physics baseline,142.3,138.4 to 146.1,121.4,118.2 to 124.5
+6. Transfer: UR10 ID-based to UR3 exp3/4,Neural network (20 seeds),711.6,seeds 170.5 to 1348.4,680.8,seeds 145.0 to 1300.7
+7. Transfer: UR10 motion-based to UR3 exp3/4,Formula,419.4,406.0 to 433.6,393.7,379.0 to 407.6
+7. Transfer: UR10 motion-based to UR3 exp3/4,Physics baseline,143.4,139.4 to 147.2,122.3,119.1 to 125.5
+7. Transfer: UR10 motion-based to UR3 exp3/4,Neural network (20 seeds),378.7,seeds 264.3 to 537.4,357.2,seeds 254.3 to 508.7
+"8. Train UR3 exp3/4, test exp5 (20-60 s)",Formula,196.1,146.8 to 244.7,9.9,6.6 to 13.5
+"8. Train UR3 exp3/4, test exp5 (20-60 s)",Physics baseline,1308.5,1271.1 to 1341.6,54.5,49.6 to 59.7
+"8. Train UR3 exp3/4, test exp5 (20-60 s)",Neural network (20 seeds),843.2,seeds 364.3 to 1348.8,32.6,seeds 13.4 to 51.8
+"9. Train UR3 exp3/4 + exp5, test exp6 (564 s)",Formula,7700.3,6238.6 to 8821.5,21.9,18.5 to 24.4
+"9. Train UR3 exp3/4 + exp5, test exp6 (564 s)",Physics baseline,3603.9,2475.4 to 5055.1,10.5,6.9 to 15.2
+"9. Train UR3 exp3/4 + exp5, test exp6 (564 s)",Neural network (20 seeds),18230.6,seeds 12881.4 to 25203.0,52.0,seeds 36.7 to 72.0

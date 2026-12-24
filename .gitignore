@@ -1,0 +1,11 @@
+# Raw data: do not commit (large, and redistributed by the authors under CC BY 4.0)
+datasets/
+datasets.zip
+Experiments/
+Experiments.zip
+
+# macOS and Python cache
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
